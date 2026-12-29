@@ -1,3 +1,6 @@
+// Reverse the lines of a file, byte for byte.
+// Only LF ends a line; every other byte stays with its line.
+// Line offsets are collected in one scan, then copied in reverse order.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
